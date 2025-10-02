@@ -1,0 +1,6 @@
+# Ignorar archivo privado.txt
+privado.txt
+
+# Ignorar carpeta privada
+
+/privada
